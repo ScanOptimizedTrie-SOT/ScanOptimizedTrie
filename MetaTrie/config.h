@@ -1,0 +1,28 @@
+#define CUCKOO_BUCKET_SIZE 4
+#define BITS_PER_SYMBOL 5
+#define MAX_JUMP_SYMBOLS 8
+#define TAG_BITS 4
+#define MULTITHREADING
+
+#define LEAF_BUCKET_SIZE 20
+#define LEAF_BUCKET_TAG_BITS_8
+
+// #define LEAF_BUCKET_CNT 3276800 * 6
+
+// #define HINT_STAT
+
+#ifdef HINT_STAT
+#define DEPTH_CNT
+#endif
+
+#define CUCKOO_ALLOC_SHIFT 2
+
+// abalation
+#define OPTIMIZE_TAG
+#define OPTIMIZE_SIMD
+#define OPTIMIZE_LAZY_BUCKET
+#define OPTIMIZE_CUCKOO_ACCELERATION
+
+
+#define QSBR_RCU
+#define QSBR_SCAN
