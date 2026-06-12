@@ -7,8 +7,6 @@ This repository contains the code used in our paper experiments. It is organized
 - `other-benchmarked-indexes/`: third-party indexes used for comparison (ARTOLC, HOT, LITS, Wormhole, etc.).
 - Root headers (`leaf_bucket.h`, `qsbr_rcu.h`, `hint_cache.h`, `simd_tag.h`): our custom components used by the library.
 
-This artifact targets Linux on x86_64. It was built to reproduce experimental results and is not intended to be a production-ready index.
-
 ## Building
 
 Run `make` in the repository root:
